@@ -1,3 +1,5 @@
+20261018, main: https://yuzho-amd.github.io/rtp-llm/main/e257ae4/
+
 20261017, main: https://yuzho-amd.github.io/rtp-llm/main/4ba1f9c/
 
 20261016, main: https://yuzho-amd.github.io/rtp-llm/main/1799064/
